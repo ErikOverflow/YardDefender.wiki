@@ -18,19 +18,26 @@ void Awake()
 }
 ```
 
-GameData.cs
+Game.cs
 ```
-int gameId;
-string name;
-bool newGamePlus;
+GameData gameData;
 
 public static Action DataChanged;
+
+void Awake()
+{
+    // Get selected game from playerprefs and set gameData.id;
+}
+
+void LoadData()
+{
+    gameData = DataService.instance.ReadGameData<GameData>(gameData.id);
+}
 ```
 
 Player.cs
 ```
-int level;
-int experience;
+PlayerData playerData;
 
 public static Action DataChanged;
 
@@ -41,7 +48,7 @@ void Awake()
 
 void LoadData()
 {
-    DataService.
+    playerData = DataService.instance.ReadGameData<PlayerData>(gameData.id);
 }
 ```
 
