@@ -22,7 +22,7 @@ Game.cs
 ```
 GameData gameData;
 
-public static Action DataChanged;
+public Action DataLoaded;
 
 void Awake()
 {
@@ -43,12 +43,38 @@ public static Action DataChanged;
 
 void Awake()
 {
-    GameData.DataChanged += LoadData();
+    gameData.DataLoaded += LoadData;
 }
 
 void LoadData()
 {
     playerData = DataService.instance.ReadGameData<PlayerData>(gameData.id);
+}
+```
+
+Inventory.cs
+```
+IEnumerable<ItemData> itemData;
+
+public Action<ItemData> ItemEquipped;
+```
+
+Equipment.cs
+```
+WeaponData weaponData;
+
+public Action EquipmentChanged;
+
+void Awake()
+{
+    inventory.ItemEquipped += Equip;
+}
+
+void Equip(ItemData itemData)
+{
+    if(itemData is WeaponData wd)
+        weaponData = wd;
+    EquipmentChanged?.Invoke();
 }
 ```
 
