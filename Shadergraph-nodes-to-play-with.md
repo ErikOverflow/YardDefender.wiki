@@ -9,3 +9,5 @@ Input -> Basic -> Time (use to make things happen over time. 0 = start, 1 = end)
 Math -> Interpolation -> Lerp (use with time)
 
 Math -> Advanced -> Posterize (hardens transitions between hues)
+
+https://forum.unity.com/threads/need-tips-on-creating-inline-glow-shader-for-2d-polygons.506814/
