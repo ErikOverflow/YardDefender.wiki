@@ -1,7 +1,4 @@
-# Script Structure:
-Scripts are organized into 3 categories: [**Controllers**](https://github.com/ErikOverflow/YardDefender/tree/master/YardDefender/Assets/Scripts/Controllers), [**Data**](https://github.com/ErikOverflow/YardDefender/tree/master/YardDefender/Assets/Scripts/Data), and [**Templates**](https://github.com/ErikOverflow/YardDefender/tree/master/YardDefender/Assets/Scripts/Templates)
-
-
+# Overview
 This is an example game that I've built in Unity that encompasses many of my preferred methods for solving problems. I will be documenting these problems in a way that I can use this as a guideline for implementing the following in other games.
 
 Things like:
@@ -21,3 +18,13 @@ Things like:
 - Pausing
 - A* movement
 - Dynamic UI
+
+***
+
+# Script Structure:
+Data, logic, and configuration are managed in separate scripts. These are kept separate in an effort to keep everything as modular as possible. Modularity is important to avoid a spiderweb of connections between scripts. A downside to this decoupling is the loss of linear logic. In other words, it is more cumbersome to ensure scripts run in a specific order. In most cases, however, it is an indicator of poor design to have significant amounts of linear logic.
+
+Scripts are organized into 3 categories:  [**Data**](https://github.com/ErikOverflow/YardDefender/tree/master/YardDefender/Assets/Scripts/Data), [**Controllers**](https://github.com/ErikOverflow/YardDefender/tree/master/YardDefender/Assets/Scripts/Controllers), and [**Templates**](https://github.com/ErikOverflow/YardDefender/tree/master/YardDefender/Assets/Scripts/Templates)
+
+## Data Scripts:
+Data scripts are scripts designed to hold, save, and structure data. All critical information about the current state of the game can be found in these scripts. These scripts do not control game mechanics and are considered the "source of truth" about the current state of the game.
