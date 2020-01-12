@@ -27,4 +27,7 @@ Data, logic, and configuration are managed in separate scripts. This results in 
 Scripts are organized into 3 categories:  [**Data**](https://github.com/ErikOverflow/YardDefender/tree/master/YardDefender/Assets/Scripts/Data), [**Controllers**](https://github.com/ErikOverflow/YardDefender/tree/master/YardDefender/Assets/Scripts/Controllers), and [**Templates**](https://github.com/ErikOverflow/YardDefender/tree/master/YardDefender/Assets/Scripts/Templates)
 
 ## Data Scripts:
-[**Data scripts**](https://github.com/ErikOverflow/YardDefender/tree/master/YardDefender/Assets/Scripts/Data) hold, save, and structure game data. All critical information about the current state of the game can be found in these scripts. These scripts do not control game mechanics and are considered the "source of truth" about the current state of the game.
+[**Data**](https://github.com/ErikOverflow/YardDefender/tree/master/YardDefender/Assets/Scripts/Data) holds, saves, and structures game data. All critical information about the current state of the game can be found in these scripts. These are considered the "source of truth" about the current state of the game.
+
+## Controller Scripts:
+[**Controllers**](https://github.com/ErikOverflow/YardDefender/tree/master/YardDefender/Assets/Scripts/Controllers) manage game logic. These typically depend on data scripts for some of their logic.
