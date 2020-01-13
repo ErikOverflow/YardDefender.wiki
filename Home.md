@@ -20,7 +20,8 @@ Scripts are organized into 3 categories to meet the above rule:  [**Data**](http
 
 ***
 
-- Saving game data using SQLite
+Saving game data using SQLite
+
 - Managing an inventory
 - Leveling/stats
 - Separating audio channels
