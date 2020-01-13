@@ -18,6 +18,8 @@ Things like:
 - Pausing
 - A* movement
 - Dynamic UI
+- Abstract classes
+- Generic methods
 
 ***
 
@@ -30,7 +32,7 @@ Scripts are organized into 3 categories to meet the above rule:  [**Data**](http
 [**Data**](https://github.com/ErikOverflow/YardDefender/tree/master/YardDefender/Assets/Scripts/Data) holds, saves, and structures game data. All critical information about the current state of the game can be found in these scripts. These are considered the "source of truth" about the current state of the game.
 
 ## Controller Scripts:
-[**Controllers**](https://github.com/ErikOverflow/YardDefender/tree/master/YardDefender/Assets/Scripts/Controllers) manage game logic. These typically depend on data scripts for some of their logic.
+[**Controllers**](https://github.com/ErikOverflow/YardDefender/tree/master/YardDefender/Assets/Scripts/Controllers) manage game logic. A controller can read from Data scripts and control physics and interactions in game. Modifying data should only happen through exposed public methods on the Data scripts themselves.
 
 ## Template Scripts:
-[**Templates**](https://github.com/ErikOverflow/YardDefender/tree/master/YardDefender/Assets/Scripts/Templates) contain configuration logic or scriptable objects.
+[**Templates**](https://github.com/ErikOverflow/YardDefender/tree/master/YardDefender/Assets/Scripts/Templates) contain configuration logic or scriptable objects. Scripts for generating Enemy, Item, or Level assets can be found here.
