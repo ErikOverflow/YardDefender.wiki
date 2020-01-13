@@ -6,7 +6,7 @@ Things like:
 - Managing an inventory
 - Leveling/stats
 - Separating audio channels
-- Developing for multiple platforms
+- Writing platform-specific code
 - Handling touch input
 - Singletons
 - Screen capturing
