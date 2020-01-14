@@ -20,7 +20,7 @@ Scripts are organized into 3 categories to meet the above rule:  [**Data**](http
 
 ***
 
-Saving game data using SQLite
+[Saving Game Data using SQLite4Unity3d](https://github.com/ErikOverflow/YardDefender/wiki/Saving-Game-Data-to-SQLite)
 
 - Managing an inventory
 - Leveling/stats
