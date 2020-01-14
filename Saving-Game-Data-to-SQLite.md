@@ -34,24 +34,29 @@ Assuming all data classes implement Data or GameData, DataService should not req
 
 ### Examples:
 
-Reading data by Id.
+Reading data by Id example in [GameInfo.cs](https://github.com/ErikOverflow/YardDefender/blob/43bf5a1a79d0bbceb25c09ed70819760d63527e9/YardDefender/Assets/Scripts/Data/GameInfo.cs#L21):
 ```
 saveData = DataService.instance.ReadRowById<SaveData>(saveId);
 ```
 
-Read data by GameId (A specific save slot):
+Read data by GameId (A specific save slot) example in [PlayerInfo.cs](https://github.com/ErikOverflow/YardDefender/blob/master/YardDefender/Assets/Scripts/Data/PlayerInfo.cs):
 ```
-PlayerData playerData = DataService.instance.ReadRowByGameId<PlayerData>(saveId);
+PlayerData playerData = DataService.instance.ReadRowByGameId<PlayerData>(gameInfo.SaveData.Id);
 ```
 
-Update data:
+Update data example in [PlayerInfo.cs](https://github.com/ErikOverflow/YardDefender/blob/master/YardDefender/Assets/Scripts/Data/PlayerInfo.cs):
 ```
 DataService.instance.UpdateRow<PlayerData>(playerData);
 ```
 
-Create Data:
+Create Data example in [SaveData.cs](https://github.com/ErikOverflow/YardDefender/blob/master/YardDefender/Assets/Scripts/Data/SaveInfo.cs):
 ```
 PlayerData playerData = DataService.instance.CreateRow<PlayerData>();
 playerData.SaveId = saveData.Id;
 DataService.instance.UpdateRow<PlayerData>(playerData);
+```
+
+Delete Data example in [SelectGameController.cs](https://github.com/ErikOverflow/YardDefender/blob/master/YardDefender/Assets/Scripts/Controllers/SelectGameController.cs):
+```
+DataService.instance.DeleteRow<SaveData>(saveData);
 ```
