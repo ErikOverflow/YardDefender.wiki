@@ -49,7 +49,7 @@ Update data example in [**PlayerInfo.cs**](https://github.com/ErikOverflow/YardD
 DataService.instance.UpdateRow<PlayerData>(playerData);
 ```
 
-Create Data example in [**SaveData.cs**](https://github.com/ErikOverflow/YardDefender/blob/master/YardDefender/Assets/Scripts/Data/SaveInfo.cs):
+Create then update Data example in [**SaveData.cs**](https://github.com/ErikOverflow/YardDefender/blob/master/YardDefender/Assets/Scripts/Data/SaveInfo.cs):
 ```
 PlayerData playerData = DataService.instance.CreateRow<PlayerData>();
 playerData.SaveId = saveData.Id;
