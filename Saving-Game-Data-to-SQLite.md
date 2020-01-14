@@ -34,7 +34,7 @@ Assuming all data classes implement Data or GameData, DataService should not req
 
 ### Examples:
 
-Reading data by Id example in [**GameInfo.cs**](https://github.com/ErikOverflow/YardDefender/blob/43bf5a1a79d0bbceb25c09ed70819760d63527e9/YardDefender/Assets/Scripts/Data/GameInfo.cs):
+Reading data by Id example in [**GameInfo.cs**](https://github.com/ErikOverflow/YardDefender/blob/master/YardDefender/Assets/Scripts/Data/GameInfo.cs):
 ```
 saveData = DataService.instance.ReadRowById<SaveData>(saveId);
 ```
