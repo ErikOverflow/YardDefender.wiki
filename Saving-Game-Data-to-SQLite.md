@@ -7,7 +7,7 @@
 
 - [**SQLite4Unity3d**](https://github.com/robertohuertasm/SQLite4Unity3d)
 
-### General Knowledge:
+### General Overview:
 
 DataService.cs should be configured to run before any other scripts by [**adding it to the beginning of the execution order**](https://docs.unity3d.com/Manual/class-MonoManager.html). This ensures that the script is available for reading/writing to a DB, even during Awake.
 
